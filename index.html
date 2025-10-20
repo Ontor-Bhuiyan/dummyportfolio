@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Dummy Portfolio</title>
+
+    <!-- google_font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+
+    <!-- daisy and tailwind cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@3.8.1/dist/full.css" rel="stylesheet" type="text/css" />
+    <link rel="icon" href="./assets/fav-icon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- fontawesome_cdn -->
+    <script src="https://kit.fontawesome.com/f976c365d7.js" crossorigin="anonymous"></script>
+
+    <!-- style.css -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="font-Manrope bg-gradient-to-b from-black to-blue-950">
+    <!-- header_sec start -->
+    <header class="">
+        <!-- navbar_sec start -->
+        <nav class="w-full fixed z-50 mb-5 backdrop-blur shadow-md bg-black/20 border-black/10">
+            <div class="md:container mx-auto">
+                <div class="navbar justify-between lg:justify-normal">
+                    <div class="dropdown order-2 md:order-none">
+                        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden text-blue-400">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+                        </div>
+                        <ul tabindex="0"
+                            class="menu menu-sm dropdown-content bg-black/20 rounded-box z-1 mt-3 w-52 p-2 shadow -left-[154px] text-center">
+                            <li class="text-white hover:text-blue-500"><a href="index.html">Biography</a></li>
+                            <li class="text-white hover:text-blue-500"><a href="projects.html">Projects</a></li>
+                            <li>
+                                <a class="relative font-bold text-transparent bg-clip-text bg-gradient-to-r from-red-700 to-red-600 hover:bg-transparent hover:text-gray-400 glow-text" href="hot-slider.html">Hot</a>
+                            </li>
+                            <div>
+                                <a class="btn p-4 text-start rounded-full hover:bg-blue-800 bg-blue-950 text-white border-2 border-blue-700 hover:border-blue-700 font-extrabold capitalize" href="https://discord.gg/">Contact us<i class="fa-brands fa-discord"></i></a>
+                            </div>
+                        </ul>
+                    </div>
+                    <a class="btn btn-ghost text-sm md:text-xl font-bold text-gray-100 hover:bg-transparent order-1 md:order-none" href="index.html"><img class="h-10" src="./assets/logo.png" alt="">Dummy Portfolio</a>
+                    <div class="navbar-center mx-auto hidden lg:flex">
+                        <ul class="menu menu-horizontal px-1">
+                            <li><a class="hover:bg-transparent hover:text-gray-400 text-white" href="index.html">Biography</a></li>
+                            <li><a class="hover:bg-transparent hover:text-gray-400 text-white" href="projects.html">Projects</a></li>
+                            <li><a class="relative font-bold text-transparent bg-clip-text bg-gradient-to-r from-red-700 to-red-600 hover:bg-transparent hover:text-gray-400 glow-text" href="hot-slider.html">Hot</a></li>
+                        </ul>
+                    </div>
+                    <div class="hidden ml-48 md:flex">
+                        <a class="btn rounded-full hover:bg-blue-800 bg-blue-950 text-white border-2 border-blue-700 hover:border-blue-700 font-extrabold capitalize" href="https://mail.google.com/mail/?view=cm&fs=1&to=dummy@gmail.com" target="_blank">Hire Me<img class="w-5" src="assets/envelope.png" alt=""></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <!-- navbar_sec end -->
+
+        <!-- banner_sec start -->
+        <section class="md:container mx-auto pt-20 py-5 md:pt-20 md:pb-10 lg:py-20">
+            <div class="flex items-center justify-center p-6 mt-50px md:mt-[100px]">
+                <div id="wrap" class="grid grid-cols-4 md:grid-cols-8 gap-0 md:gap-6"></div>
+            </div>
+
+            <div class="w-3/4 mx-auto text-center overflow-hidden z-50">
+                <h1 class="text-3xl mb-5 md:text-4xl lg:text-6xl font-extrabold bg-gradient-to-r from-blue-400 to-red-500 bg-clip-text text-transparent">
+                    A self taught editor enthusiastic with videography and digital graphic works
+                </h1>
+                <p class="mb-10 text-gray-300 text-[16px] font-bold">
+                    <span class="text-[25px] font-extrabold">Dummy Man</span> is from Bangladesh, born in 2001. I have spent better half of my teenage life on the internet and I have always been amazed by what can be done with digital graphic tools. I have attempted using commonly known programs such as 
+                    <span class="text-[20px] text-blue-400">Sony Vegas, Camtasia Studio, Filmora, Capcut</span> & many others. I have especially and mostly used Adobe programs like 
+                    <span class="text-[20px] text-red-400">After Effects, Premiere Pro, Photoshop, Illustrator</span> as well. I believe to be between beginner and intermediate level as an editor both in image illustrations and videography. There is always something new to learn.
+                </p>
+            </div>
+            <p class="text-white p-[10px] text-[25px] font-extrabold block md:block lg:hidden text-center">Socials:</p>
+            <div class="flex justify-center items-center h-[80px]">
+                <!-- ✅ Mobile and Medium screen: Slider will show -->
+                <div class="relative w-[300px] overflow-hidden block lg:hidden" id="sliderContainer">
+                    <div id="slides" class="flex transition-transform duration-700 ease-in-out">
+                        <div class="min-w-full flex justify-center">
+                            <a href="https://discordapp.com/" class="flex items-center gap-2 px-5 py-2 rounded-full border border-blue-600 text-white font-bold hover:bg-blue-800 transition">
+                                <img src="./assets/discord.png" class="w-5" alt=""> Discord
+                            </a>
+                        </div>
+
+                        <div class="min-w-full flex justify-center">
+                            <a href="https://t.me/" class="flex items-center gap-2 px-5 py-2 rounded-full border border-blue-600 text-white font-bold hover:bg-blue-800 transition">
+                                <img src="./assets/telegram.png" class="w-5" alt=""> Telegram
+                            </a>
+                        </div>
+
+                        <div class="min-w-full flex justify-center">
+                            <a href="https://mail.google.com/" class="flex items-center gap-2 px-5 py-2 rounded-full border border-blue-600 text-white font-bold hover:bg-blue-800 transition">
+                                <img src="./assets/gmail.png" class="w-5" alt=""> Gmail
+                            </a>
+                        </div>
+
+                        <div class="min-w-full flex justify-center">
+                            <a href="https://youtube.com/" class="flex items-center gap-2 px-5 py-2 rounded-full border border-blue-600 text-white font-bold hover:bg-blue-800 transition">
+                                <img src="./assets/youtube.png" class="w-5" alt=""> Youtube
+                            </a>
+                        </div>
+
+                        <div class="min-w-full flex justify-center">
+                            <a href="https://facebook.com/" class="flex items-center gap-2 px-5 py-2 rounded-full border border-blue-600 text-white font-bold hover:bg-blue-800 transition">
+                                <img src="./assets/facebook.png" class="w-5" alt=""> Facebook
+                            </a>
+                        </div>
+
+                        <div class="min-w-full flex justify-center">
+                            <a href="https://instagram.com/" class="flex items-center gap-2 px-5 py-2 rounded-full border border-blue-600 text-white font-bold hover:bg-blue-800 transition">
+                                <img src="./assets/instagram.png" class="w-5" alt=""> Instagram
+                            </a>
+                        </div>
+
+                        <div class="min-w-full flex justify-center">
+                            <a class="flex items-center gap-2 px-5 py-2 rounded-full border border-blue-600 text-white font-bold hover:bg-blue-800 transition" id="mobile-demo-button">
+                                Demo
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Prev Button -->
+                    <button id="prevBtn" class="absolute top-1/2 left-3 -translate-y-1/2 bg-black/40 text-white p-3 rounded-full hover:bg-black/60">‹</button>
+
+                    <!-- Next Button -->
+                    <button id="nextBtn" class="absolute top-1/2 right-3 -translate-y-1/2 bg-black/40 text-white p-3 rounded-full hover:bg-black/60">›</button>
+                </div>
+
+                <!-- ✅ Desktop: Normal buttons show -->
+                <div class="hidden lg:flex  gap-4 justify-center">
+                    <div class="py-[10px] text-[20px] font-bold">
+                        <p class="text-white hidden lg:block">Socials:</p>
+                    </div>
+
+                    <a href="https://discordapp.com/" class="flex items-center gap-2 px-5 py-2 rounded-full border border-blue-600 text-white font-bold hover:bg-blue-800 transition">
+                        <img src="./assets/discord.png" class="w-5" alt=""> Discord
+                    </a>
+
+                    <a href="https://t.me/" class="flex items-center gap-2 px-5 py-2 rounded-full border border-blue-600 text-white font-bold hover:bg-blue-800 transition">
+                        <img src="./assets/telegram.png" class="w-5" alt=""> Telegram
+                    </a>
+
+                    <a href="https://mail.google.com/" class="flex items-center gap-2 px-5 py-2 rounded-full border border-blue-600 text-white font-bold hover:bg-blue-800 transition">
+                        <img src="./assets/gmail.png" class="w-5" alt=""> Gmail
+                    </a>
+
+                    <a href="https://youtube.com/" class="flex items-center gap-2 px-5 py-2 rounded-full border border-blue-600 text-white font-bold hover:bg-blue-800 transition">
+                        <img src="./assets/youtube.png" class="w-5" alt=""> Youtube
+                    </a>
+
+                    <a href="https://facebook.com/" class="flex items-center gap-2 px-5 py-2 rounded-full border border-blue-600 text-white font-bold hover:bg-blue-800 transition">
+                        <img src="./assets/facebook.png" class="w-5" alt=""> Facebook
+                    </a>
+
+                    <a href="https://instagram.com/" class="flex items-center gap-2 px-5 py-2 rounded-full border border-blue-600 text-white font-bold hover:bg-blue-800 transition">
+                        <img src="./assets/instagram.png" class="w-5" alt=""> Instagram
+                    </a>
+
+                    <a class="flex items-center gap-2 px-5 py-2 rounded-full border border-blue-600 text-white font-bold hover:bg-blue-800 transition cursor-pointer" id="demo-button">
+                        Demo
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- banner_sec end -->
+    </header>
+    <!-- header_sec end -->
+
+    <!-- main_sec start -->
+    <main>
+        <!-- experiences_sec start -->
+        <section class="pt-5 pb-8 md:py-5 lg:pt-10 lg:pb-20 mx-5 md:mx-24">
+            <!-- experiences_content -->
+            <div class="text-start mx-5 md:mx-24">
+                <div class="badge badge-md mb-4 bg-blue-950 border-blue-700 text-gray-300 p-3 font-semibold">Skills & Experiences</div>
+                <h2 class="text-2xl md:text-5xl text-gray-200 font-bold mb-6">A list of</h2>
+                <p class="font-medium mb-6 text-gray-400">experiences that I have gained over the years online.</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 mx-5 md:mx-24">
+                <div>
+                    <!-- Fluency in English -->
+                    <div class="collapse collapse-arrow bg-base-100 border-base-300 rounded-lg text-start bg-blue-950 border-2 border-blue-700 text-white">
+                        <input type="radio" name="my-accordion-2">
+                        <div class="flex items-center collapse-title font-semibold">
+                            <img class="w-[25px] h-[25px] mr-4" src="./assets/faq/english.png" alt="">
+                            <div>Fluency in English</div>
+                        </div>
+                        <div class="collapse-content text-sm">I have spent better half of my life communicating with people all over the world as a hobby and picked up moderate fluency over written and spoken English.</div>
+                    </div>
+                    
+                    <!-- Graphic & Video Editing -->
+                    <div class="collapse collapse-arrow bg-base-100 border-base-300 rounded-lg text-start bg-blue-950 border-2 border-blue-700 text-white my-5">
+                        <input type="radio" name="my-accordion-2">
+                        <div class="flex items-center collapse-title font-semibold">
+                            <img class="w-[25px] h-[25px] mr-4" src="./assets/faq/graphic-designer.png" alt="">
+                            <div>Graphic & Video Editing</div>
+                        </div>
+                        <div class="collapse-content text-sm">I have been tinkering with digital creation tools for a very long time. But, I am always creating room to expand my skills.</div>
+                    </div>
+                    
+                    <!-- Social Media Management & Content Creation -->
+                    <div class="collapse collapse-arrow bg-base-100 border-base-300 rounded-lg text-start bg-blue-950 border-2 border-blue-700 text-white">
+                        <input type="radio" name="my-accordion-2">
+                        <div class="flex items-center collapse-title font-semibold">
+                            <img class="w-[25px] h-[25px] mr-4" src="./assets/faq/social-media-manager.png" alt="">
+                            <div>Social Media Management & Content Creation</div>
+                        </div>
+                        <div class="collapse-content text-sm">I have volunteered as a chat support / helper over an online community for over 9 years. This has gained me the ability to mediate between me and my clients in a professional manner.</div>
+                    </div>
+                </div>
+                <div class="text-white">
+                    <!-- Customer Service | Chat Support -->
+                    <div class="collapse collapse-arrow bg-base-100 border-base-300 rounded-lg text-start bg-blue-950 border-2 border-blue-700 text-white">
+                        <input type="radio" name="my-accordion-2">
+                        <div class="flex items-center collapse-title font-semibold">
+                            <img class="w-[25px] h-[25px] mr-4" src="./assets/faq/headphone.png" alt="">
+                            <div>Customer Service | Chat Support</div>
+                        </div>
+                        <div class="collapse-content text-sm">I have volunteered as a chat support / helper over an online community for over 9 years. This has gained me the ability to mediate between me and my clients in a professional manner.</div>
+                    </div>
+
+                    <!-- Administration -->
+                    <div class="collapse collapse-arrow bg-base-100 border-base-300 rounded-lg text-start bg-blue-950 border-2 border-blue-700 text-white my-5">
+                        <input type="radio" name="my-accordion-2">
+                        <div class="flex items-center collapse-title font-semibold">
+                            <img class="w-[25px] h-[25px] mr-4" src="./assets/faq/admin.png" alt="">
+                            <div>Administration</div>
+                        </div>
+                        <div class="collapse-content text-sm">I have volunteered as an administrator over an online community for over 9 years which gained me experience of managing staff and moderation teams that consists more than 100 members each.</div>
+                    </div>
+                    
+                    <!-- Human Resource -->
+                    <div class="collapse collapse-arrow bg-base-100 border-base-300 rounded-lg text-start bg-blue-950 border-2 border-blue-700 text-white">
+                        <input type="radio" name="my-accordion-2">
+                        <div class="flex items-center collapse-title font-semibold">
+                            <img class="w-[25px] h-[25px] mr-4" src="./assets/faq/user-groups.png" alt="">
+                            <div>Human Resource</div>
+                        </div>
+                        <div class="collapse-content text-sm">I have volunteered in HR program for the same online community for over 9 years upholding the standard professionalism when hiring new recruits for them.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- experiences_sec end -->
+    
+        <!-- slider -->
+        
+
+    </main>
+    <!-- main_sec end -->
+
+    <!-- footer_sec start -->
+    <footer class="footer-horizontal footer-center bg-black text-white text-base-content rounded py-8 md:py-4 p-4 md:p-10">
+        <div class="mb-3 md:mb-4">
+            <a class="btn btn-ghost text-xl font-bold text-gray-100 hover:bg-transparent order-1 md:order-none" href="index.html">
+            <img class="h-10" src="./assets/logo.png" alt="">Dummy Portfolio</a>
+        </div>
+        <nav class="grid grid-cols-1 md:grid-flow-col gap-6 md:gap-5 mb-5">
+            <a class="link link-hover" href="index.html">Biography</a>
+            <a class="link link-hover" href="projects.html">Projects</a>
+            <a class="link link-hover" href="hot-slider.html">Hot</a>
+        </nav>
+        <div>
+            <p class="text-gray-500">Copyright &copy; 2025 - modified by Ontor Bhuiyan</p>
+        </div>
+    </footer>
+    <!-- footer_sec end -->
+
+    <!-- javascript code start -->
+    <!-- button slider for mobile and medium screen start -->
+    <script>
+        // button slider for mobile and medium screen
+        const slides = document.getElementById("slides");
+        const sliderContainer = document.getElementById("sliderContainer");
+        const totalSlides = slides.children.length;
+        const prevBtn = document.getElementById("prevBtn");
+        const nextBtn = document.getElementById("nextBtn");
+        let currentIndex = 0;
+        let intervalId;
+
+        function showSlide(index) {
+            currentIndex = (index + totalSlides) % totalSlides;
+            slides.style.transform = `translateX(-${currentIndex * 100}%)`;
+        }
+
+        function startAutoplay() {
+            intervalId = setInterval(() => {
+                showSlide(currentIndex + 1);
+            }, 2000);
+        }
+
+        function stopAutoplay() {
+            clearInterval(intervalId);
+        }
+
+        // Prev/Next Button Event
+        prevBtn.addEventListener("click", () => {
+            showSlide(currentIndex - 1);
+        });
+        nextBtn.addEventListener("click", () => {
+            showSlide(currentIndex + 1);
+        });
+
+        // Hover করলে autoplay থামবে
+        sliderContainer.addEventListener("mouseenter", stopAutoplay);
+        sliderContainer.addEventListener("mouseleave", startAutoplay);
+
+        // Initial show
+        showSlide(currentIndex);
+        startAutoplay();
+    </script>
+    <!-- button slider for mobile and medium screen end -->
+
+    <!-- progress bar coding start -->
+    <script>
+        // items unchanged
+        const items = [
+        { label: "", percent: 70, icon: {img: "assets/logos/photoshop.svg"} },
+        { label: "", percent: 50, icon: {img: "assets/logos/adobe-premiere.svg"} },
+        { label: "", percent: 40, icon: {img: "assets/logos/adobe-after-effects.svg"} },
+        { label: "", percent: 25, icon: {img: "assets/logos/adobe-illustrator.svg"} },
+        { label: "", percent: 85, icon: {img: "assets/logos/capcut.svg"} },
+        { label: "", percent: 80, icon: {img: "assets/logos/camtasia.svg"} },
+        { label: "", percent: 65, icon: {img: "assets/logos/Vegas Pro 15.0.svg"} },
+        { label: "", percent: 40, icon: {img: "assets/logos/filmora.svg"} }
+        ];
+
+        const wrap = document.getElementById('wrap');
+        const SPEED = 0.5;
+
+        // helpers to read CSS vars
+        function numVar(name, fallback){
+        const v = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+        const n = parseFloat(v);
+        return Number.isFinite(n) ? n : fallback;
+        }
+        function strVar(name, fallback){
+        const v = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+        return v || fallback;
+        }
+
+        function makeCard({label, percent, icon}, RADIUS, STROKE, ICON_SIZE) {
+        const card = document.createElement('div');
+        card.className = "circle-card";
+
+        // SVG (track + progress)
+        const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
+        svg.setAttribute('viewBox','0 0 100 100');
+        svg.setAttribute('class','absolute inset-0');
+
+        const track = document.createElementNS('http://www.w3.org/2000/svg','circle');
+        track.setAttribute('cx','50'); track.setAttribute('cy','50');
+        track.setAttribute('r', String(RADIUS));
+        track.setAttribute('fill','none');
+        track.setAttribute('stroke','#ffffff22');
+        track.setAttribute('stroke-width', String(STROKE));
+        svg.appendChild(track);
+
+        const prog = document.createElementNS('http://www.w3.org/2000/svg','circle');
+        prog.setAttribute('cx','50'); prog.setAttribute('cy','50');
+        prog.setAttribute('r', String(RADIUS));
+        prog.setAttribute('fill','none');
+        prog.setAttribute('stroke','#ef4444');
+        prog.setAttribute('stroke-width', String(STROKE));
+        prog.setAttribute('stroke-linecap','round');
+        prog.style.transform = 'rotate(-90deg)';
+        prog.style.transformOrigin = '50% 50%';
+        svg.appendChild(prog);
+
+        // center icon
+        const center = document.createElement('div');
+        center.className = "circle-center";
+        if (icon) {
+            const tile = document.createElement('div');
+            tile.style.width  = ICON_SIZE;
+            tile.style.height = ICON_SIZE;
+            tile.style.borderRadius = '1rem';
+            tile.style.display = 'flex';
+            tile.style.alignItems = 'center';
+            tile.style.justifyContent = 'center';
+            tile.style.boxShadow = '0 4px 10px rgba(0,0,0,.15)';
+            if (icon.img) {
+            tile.innerHTML = `<img src="${icon.img}" style="max-width:70%;max-height:70%;">`;
+            } else {
+            tile.textContent = icon.text || '';
+            }
+            center.appendChild(tile);
+        }
+
+        const cap = document.createElement('div');
+        cap.className = "circle-cap";
+        cap.textContent = label;
+
+        card.append(svg, center, cap);
+        wrap.appendChild(card);
+
+        // animation
+        const C = 2 * Math.PI * RADIUS;
+        prog.style.strokeDasharray  = C;
+        prog.style.strokeDashoffset = C;
+        const target = C * (1 - percent/100);
+        let current = C;
+
+        function tick(){
+            if (current > target){
+                current = Math.max(current - (C * SPEED / 100), target);
+                prog.style.strokeDashoffset = current;
+                requestAnimationFrame(tick);
+            } else {
+                prog.style.strokeDashoffset = target;
+            }
+            }
+        tick();
+        }
+
+        // render based on current CSS vars
+        function render(){
+            wrap.innerHTML = '';
+        const RADIUS = numVar('--ring-radius', 42);
+        const STROKE = numVar('--ring-stroke', 8);
+        const ICON   = strVar('--icon-size', '64px');
+            items.forEach(item => makeCard(item, RADIUS, STROKE, ICON));
+        }
+
+        render();
+
+        // re-render when viewport crosses the breakpoint (debounced)
+        let t;
+            window.addEventListener('resize', () => {
+            clearTimeout(t);
+            t = setTimeout(render, 150);
+        });
+    </script>
+    <!-- progress bar coding end -->
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        clifford: '#da373d',
+                        'house-primary': '#ABEF5F',
+                        'house-secondary': 'rgba(171, 239, 95, 0.5)',
+                        'work-card-one': '#E7C1D3',
+                        'work-card-two': '#EFDA6E',
+                        'work-card-three': '#A4DAC3',
+                        'work-card-four': '#77AAEA',
+                        'house-third': 'rgba(171, 239, 95, 0.2)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <script>
+        
+    </script>
+    <!-- javascript code end -->
+</body>
+</html>

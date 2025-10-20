@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hot | Dummy Portfolio</title>
+
+        <!-- google_font -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+
+        <!-- daisy and tailwind cdn -->
+        <link href="https://cdn.jsdelivr.net/npm/daisyui@3.8.1/dist/full.css" rel="stylesheet" type="text/css" />
+        <link rel="icon" href="./assets/fav-icon.png">
+        <script src="https://cdn.tailwindcss.com"></script>
+
+        <!-- fontawesome_cdn -->
+        <script src="https://kit.fontawesome.com/f976c365d7.js" crossorigin="anonymous"></script>
+
+        <!-- style.css -->
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <style>
+        /* This container is essential for creating the 3D perspective effect on large screens */
+        .perspective-container {
+            perspective: 1200px;
+        }
+            
+        /* Base styles for all slides */
+        .carousel-slide {
+            transition: transform 0.6s ease-in-out, opacity 0.6s ease-in-out, filter 0.6s ease-in-out;
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* --- DESKTOP POSITION STYLES (NO SCALING) --- */
+
+        /* Styles for the main, centered slide */
+        .carousel-slide.is-center {
+            transform: scale(1); /* আকার অপরিবর্তিত রাখা হয়েছে */
+            opacity: 1;
+            filter: blur(0);
+            z-index: 20;
+        }
+            
+        /* Styles for the slide on the left */
+        .carousel-slide.is-left {
+            transform: translateX(-15%) rotateY(30deg) scale(.80); /* Scale সরানো হয়েছে */
+            opacity: 0.7;
+            filter: blur(3px);
+            z-index: 10;
+        }
+
+        /* Styles for the slide on the right */
+        .carousel-slide.is-right {
+            transform: translateX(15%) rotateY(-30deg) scale(.80); /* Scale সরানো হয়েছে */
+            opacity: 0.7;
+            filter: blur(3px);
+            z-index: 10;
+        }
+            
+        /* Styles for any slide that is not currently visible */
+        .carousel-slide.is-hidden {
+            transform: scale(0.8); /* ছোট করে মিলিয়ে যাওয়ার জন্য */
+            opacity: 0;
+            filter: blur(10px);
+            z-index: 0;
+        }
+
+        /* --- RESPONSIVE STYLES (FOR TABLET & MOBILE) --- */
+        @media (max-width: 1024px) {
+            .perspective-container {
+                perspective: none; 
+            }
+
+            #carousel-track {
+                display: flex;
+                transition: transform 0.5s ease-in-out;
+            }
+
+            .carousel-slide {
+                position: relative;
+                flex: 0 0 100%;
+                transform: none !important;
+                opacity: 1 !important;
+                filter: none !important;
+                z-index: 1 !important;
+            }
+                
+            .carousel-slide img {
+                max-width: 85%;
+            }
+
+            #navigation-controls {
+                margin-top: 20px;
+            }
+        }
+    </style>
+
+    <body class="font-Manrope bg-gradient-to-b from-black to-blue-950">
+        <!-- header_sec start -->
+        <header class="">
+            <!-- navbar_sec start -->
+            <nav class="w-full fixed z-50 mb-5 backdrop-blur shadow-md bg-black/20 border-black/10">
+                <div class="md:container mx-auto">
+                    <div class="navbar justify-between lg:justify-normal">
+                        <div class="dropdown order-2 md:order-none">
+                            <div tabindex="0" role="button" class="btn btn-ghost lg:hidden text-blue-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+                            </div>
+                            <ul tabindex="0"
+                                class="menu menu-sm dropdown-content bg-black/20 rounded-box z-1 mt-3 w-52 p-2 shadow -left-[154px] text-center">
+                                <li class="text-white hover:text-blue-500"><a href="index.html">Biography</a></li>
+                                <li class="text-white hover:text-blue-500"><a href="projects.html">Projects</a></li>
+                                <li>
+                                    <a class="relative font-bold text-transparent bg-clip-text bg-gradient-to-r from-red-700 to-red-600 hover:bg-transparent hover:text-gray-400 glow-text" href="hot-slider.html">Hot</a>
+                                </li>
+                                <div>
+                                    <a class="btn p-4 text-start rounded-full hover:bg-blue-800 bg-blue-950 text-white border-2 border-blue-700 hover:border-blue-700 font-extrabold capitalize" href="https://discord.gg/">Contact us<i class="fa-brands fa-discord"></i></a>
+                                </div>
+                            </ul>
+                        </div>
+                        <a class="btn btn-ghost text-sm md:text-xl font-bold text-gray-100 hover:bg-transparent border-1 md:border-none" href="index.html"><img class="h-10" src="./assets/logo.png" alt="">Dummy Portfolio</a>
+                        <div class="navbar-center mx-auto hidden lg:flex">
+                            <ul class="menu menu-horizontal px-1">
+                                <li><a class="hover:bg-transparent hover:text-gray-400 text-white" href="index.html">Biography</a></li>
+                                <li><a class="hover:bg-transparent hover:text-gray-400 text-white" href="projects.html">Projects</a></li>
+                                <li><a class="relative font-bold text-transparent bg-clip-text bg-gradient-to-r from-red-700 to-red-600 hover:bg-transparent hover:text-gray-400 glow-text" href="hot-slider.html">Hot</a></li>
+                            </ul>
+                        </div>
+                        <div class="hidden ml-48 md:flex">
+                            <a class="btn rounded-full hover:bg-blue-800 bg-blue-950 text-white border-2 border-blue-700 hover:border-blue-700 font-extrabold capitalize" href="https://mail.google.com/mail/?view=cm&fs=1&to=dummy@gmail.com" target="_blank">Hire Me<img class="w-5" src="assets/envelope.png" alt=""></a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <!-- navbar_sec end -->
+        </header>
+
+        <!-- hot coding start -->
+        <div class="bg-gradient-to-br from-slate-900 to-gray-800 flex items-center justify-center pt-[228px] font-sans overflow-hidden p-4">
+            <!-- Carousel Container -->
+            <div id="carousel-container" class="w-full max-w-6xl perspective-container h-[502px]">
+                <!-- The track that holds and centers the slides -->
+                <!-- Fixed height container -->
+                <div class="relative flex items-center justify-center h-[350px]">
+                    <div id="carousel-track" class="relative w-full h-full">
+                        <!-- Slide Items -->
+                        <div class="carousel-slide">
+                            <img src="./assets/carousel image/1.png" alt="Red Shoe" class="h-auto w-auto max-w-[70%] max-h-full rounded-2xl shadow-2xl object-contain">
+                            <div class="absolute inset-0 flex items-end justify-center z-10 bottom-5">
+                                <a href="www.youtube.com" class="border border-red-900 border-opacity-40 text-white bg-gray-900 bg-opacity-40 px-2 py-1 rounded-lg">Preview</a>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="./assets/carousel image/2.png" alt="Headphones" class="h-auto w-auto max-w-[70%] max-h-full rounded-2xl shadow-2xl object-contain">
+                            <div class="absolute inset-0 flex items-end justify-center z-10 bottom-5">
+                                <a href="www.youtube.com" class="border border-red-900 border-opacity-40 text-white bg-gray-900 bg-opacity-40 px-2 py-1 rounded-lg">Preview</a>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="./assets/carousel image/3.png" alt="Watch" class="h-auto w-auto max-w-[70%] max-h-full rounded-2xl shadow-2xl object-contain">
+                            <div class="absolute inset-0 flex items-end justify-center z-10 bottom-5">
+                                <a href="www.youtube.com" class="border border-red-900 border-opacity-40 text-white bg-gray-900 bg-opacity-40 px-2 py-1 rounded-lg">Preview</a>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="./assets/carousel image/4.png" alt="Nixon Watch" class="h-auto w-auto max-w-[70%] max-h-full rounded-2xl shadow-2xl object-contain">
+                            <div class="absolute inset-0 flex items-end justify-center z-10 bottom-5">
+                                <a href="www.youtube.com" class="border border-red-900 border-opacity-40 text-white bg-gray-900 bg-opacity-40 px-2 py-1 rounded-lg">Preview</a>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="./assets/carousel image/5.png" alt="Drone" class="h-auto w-auto max-w-[70%] max-h-full rounded-2xl shadow-2xl object-contain">
+                            <div class="absolute inset-0 flex items-end justify-center z-10 bottom-5">
+                                <a href="www.youtube.com" class="border border-red-900 border-opacity-40 text-white bg-gray-900 bg-opacity-40 px-2 py-1 rounded-lg">Preview</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Controls -->
+                <div id="navigation-controls" class="flex items-center justify-center absolute left-[208px] md:top-[600px] md:left-[458px] lg:top-[420px] lg:right-[460px]">
+                    <button id="prev-button" class="px-4 py-2 text-white/70 hover:text-white transition-colors duration-300 group mr-10" aria-label="Previous">
+                        <span class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" /></svg></span>
+                    </button>
+                    <button id="next-button" class="px-4 py-2 text-white/70 hover:text-white transition-colors duration-300 group ml-10" aria-label="Next">
+                        <span class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" /></svg></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const container = document.getElementById('carousel-container');
+                const track = document.getElementById('carousel-track');
+                const slides = document.querySelectorAll('.carousel-slide');
+                const prevButton = document.getElementById('prev-button');
+                const nextButton = document.getElementById('next-button');
+                
+                const totalSlides = slides.length;
+                let centerIndex = 0;
+                let autoplayInterval = null;
+                const AUTOPLAY_DELAY = 5000;
+
+                function updateCarouselPositions() {
+                    const isMobile = window.matchMedia("(max-width: 1024px)").matches;
+
+                    if (isMobile) {
+                        // Mobile & Tablet: Normal Slider Logic
+                        track.style.transform = `translateX(-${centerIndex * 100}%)`;
+                        slides.forEach(slide => slide.className = 'carousel-slide');
+                    } else {
+                        // Desktop: 3D Perspective Logic (without scaling)
+                        const leftIndex = (centerIndex - 1 + totalSlides) % totalSlides;
+                        const rightIndex = (centerIndex + 1) % totalSlides;
+                        track.style.transform = ''; // Clear mobile transform
+
+                        slides.forEach((slide, index) => {
+                            slide.classList.remove('is-center', 'is-left', 'is-right', 'is-hidden');
+                            if (index === centerIndex) {
+                                slide.classList.add('is-center');
+                            } else if (index === leftIndex) {
+                                slide.classList.add('is-left');
+                            } else if (index === rightIndex) {
+                                slide.classList.add('is-right');
+                            } else {
+                                slide.classList.add('is-hidden');
+                            }
+                        });
+                    }
+                }
+                
+                function showNextSlide() {
+                    centerIndex = (centerIndex + 1) % totalSlides;
+                    updateCarouselPositions();
+                }
+
+                function showPrevSlide() {
+                    centerIndex = (centerIndex - 1 + totalSlides) % totalSlides;
+                    updateCarouselPositions();
+                }
+                
+                function startAutoplay() {
+                    if (autoplayInterval) clearInterval(autoplayInterval);
+                    autoplayInterval = setInterval(showNextSlide, AUTOPLAY_DELAY);
+                }
+
+                function stopAutoplay() {
+                    clearInterval(autoplayInterval);
+                }
+
+                nextButton.addEventListener('click', () => { showNextSlide(); startAutoplay(); });
+                prevButton.addEventListener('click', () => { showPrevSlide(); startAutoplay(); });
+                container.addEventListener('mouseenter', stopAutoplay);
+                container.addEventListener('mouseleave', startAutoplay);
+                
+                window.addEventListener('resize', updateCarouselPositions);
+
+                // Initial setup
+                updateCarouselPositions();
+                startAutoplay();
+            });
+        </script>
+        <!-- hot coding end -->
+
+        <!-- footer_sec start -->
+        <footer class="footer-horizontal footer-center bg-black text-white text-base-content rounded py-8 md:py-4 p-4 md:p-10">
+            <div class="mb-3 md:mb-4">
+                <a class="btn btn-ghost text-xl font-bold text-gray-100 hover:bg-transparent order-1 md:order-none" href="index.html">
+                <img class="h-10" src="./assets/dp_portfolio_2.png" alt="">Rimel's Portfolio</a>
+            </div>
+            <nav class="grid grid-cols-1 md:grid-flow-col gap-6 md:gap-5 mb-5">
+                <a class="link link-hover" href="index.html">Biography</a>
+                <a class="link link-hover" href="projects.html">Projects</a>
+                <a class="link link-hover" href="hot-slider.html">Hot</a>
+            </nav>
+            <div>
+                <p class="text-gray-500">Copyright &copy; 2025 - modified by Ontor Bhuiyan</p>
+            </div>
+        </footer>
+        <!-- footer_sec end -->
+
+        <!-- javascript code start -->
+        <script>
+            tailwind.config = {
+                theme: {
+                    extend: {
+                        colors: {
+                            clifford: '#da373d',
+                            'house-primary': '#ABEF5F',
+                            'house-secondary': 'rgba(171, 239, 95, 0.5)',
+                            'work-card-one': '#E7C1D3',
+                            'work-card-two': '#EFDA6E',
+                            'work-card-three': '#A4DAC3',
+                            'work-card-four': '#77AAEA',
+                            'house-third': 'rgba(171, 239, 95, 0.2)',
+                        }
+                    }
+                }
+            }
+        </script>
+        <!-- javascript code end -->
+    </body>
+</html>

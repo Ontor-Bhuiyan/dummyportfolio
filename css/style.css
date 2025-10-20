@@ -1,0 +1,213 @@
+/* font */
+.font-Manrope {
+    font-family: "Manrope", sans-serif;
+}
+
+/* hot button glow up */
+.glow-text {
+    animation: glow 2s ease-in-out infinite;
+    text-shadow: 0 0 5px #ef4444, 0 0 10px #ef4444, 0 0 15px #fdba74;
+}
+
+@keyframes glow {
+
+    0%,
+    100% {
+                text-shadow: 0 0 5px #ef4444, 0 0 10px #ef4444, 0 0 15px #ef4444;
+    }
+
+    50% {
+                text-shadow: 0 0 10px #ef4444, 0 0 20px #ef4444, 0 0 30px #ef4444;
+    }
+}
+
+/* progress bar coding start */
+:root{
+  --ring-radius: 42;   /* desktop */
+  --ring-stroke: 8;
+  --icon-size: 64px;
+}
+
+/* mobile tweaks */
+@media (max-width: 576px){
+  :root{
+        --ring-radius: 30;
+        --ring-stroke: 6;
+        --icon-size: 48px;
+    }
+    .circle-center img{
+        width: 25px;
+        height: 25px;
+    }
+}
+
+/* optional: center images nicely */
+.circle-card{
+    position: relative; /* md */
+    width: 5.5rem;
+    height: 5.5rem;
+}          
+@media (max-width: 576px){
+    .circle-card{
+        width: 4.5rem;
+        height: 4.5rem;
+    } 
+}
+
+.circle-center{
+    position:absolute;
+    inset:0; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    z-index: 10;
+}
+.circle-cap{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -1.75rem;
+    color: #94a3b8;
+    font-size: 0.875rem;
+}
+/* progress bar coding end */
+
+/* demo check */
+/* Mobile View (default) */
+#sliderContainer {
+  position: relative;
+  overflow: hidden;
+}
+
+#slides {
+  display: flex;
+  transition: transform 0.3s ease;
+}
+
+#slides > div {
+  flex: 0 0 100%;
+}
+
+button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 10px;
+}
+
+#prevBtn {
+  left: 10px;
+}
+
+#nextBtn {
+  right: 10px;
+}
+
+/* Medium screens (e.g., tablets, 768px and above) */
+@media (min-width: 768px) {
+  #slides > div {
+    flex: 0 0 50%; /* 2 slides per screen */
+  }
+  button {
+    display: block;
+  }
+}
+
+/* Larger screens (e.g., desktop) */
+@media (min-width: 1024px) {
+  #slides > div {
+    flex: 0 0 33.33%; /* 3 slides per screen */
+  }
+}
+
+/* font */
+.font-Manrope {
+    font-family: "Manrope", sans-serif;
+}
+
+/* hot button glow up */
+.glow-text {
+    animation: glow 2s ease-in-out infinite;
+    text-shadow: 0 0 5px #ef4444, 0 0 10px #ef4444, 0 0 15px #fdba74;
+}
+
+@keyframes glow {
+
+    0%,
+    100% {
+      text-shadow: 0 0 5px #ef4444, 0 0 10px #ef4444, 0 0 15px #ef4444;
+    }
+
+    50% {
+      text-shadow: 0 0 10px #ef4444, 0 0 20px #ef4444, 0 0 30px #ef4444;
+    }
+}
+
+/* scroll down arrow animated start */
+.arrow-container{
+  margin: 0;
+  width: 25px;
+  height: 20px;
+  cursor: pointer;
+  animation: bounce 1600ms infinite cubic-bezier(0.445, 0.05, 0.55, 0.95);
+}
+
+.arrow-down {
+  height: 5px;
+  margin-left: 6px;
+  border-radius: 5px;
+  background: white;
+  background: #f87171;
+  transform-origin: 0% 0%;
+  transform: rotate(45deg);
+}
+.arrow-down:after{
+  bottom: 0;
+  left: 100%;
+  width: 100%;
+  content: '';
+  height: 100%;
+  position: absolute;
+  border-radius: 5px;
+  background: white;
+  background: #f87171;
+  transform: rotate(-90deg);
+  transform-origin: 0% 100%;
+}
+
+@keyframes bounce{
+50% {
+    transform: translateY(-15px);
+  }
+}
+/* scroll down arrow animated end */
+
+/* scroll down tag start */
+/* Gradient animation */
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Floating up-down animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-gradient-float {
+  background-size: 200% 200%;
+  display: inline-block;
+  animation: 
+    gradient 2s ease infinite,
+    float 3s ease-in-out infinite;
+}
+/* scroll down tag end */
+
+/* slider */
